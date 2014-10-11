@@ -21,11 +21,13 @@ To enable the support, set "type" to "philipshue" and as output the IP adress of
 
 ## Switch lights off on black color
 
-Not all [colors](http://www.developers.meethue.com/documentation/core-concepts) can be displayed by the Philips Hue devices and black will be displayed bluish, dark. Therefore, you can let Hyperion switch off your lights when the light should be black:
+Not all [colors](http://www.developers.meethue.com/documentation/core-concepts) can be displayed by the Philips Hue devices and black will result in a bluish, dark color. Therefore, you can let Hyperion switch off your lights when the light should be black:
 
 ```json
 "switchOffOnBlack" : true
 ```
+
+It should be noted, that switching on / off takes more time than a color change due to a fading animation of the device.
 
 # Rate limitation
 
