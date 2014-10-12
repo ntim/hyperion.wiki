@@ -4,6 +4,12 @@ Hyperion supports Philips Hue by using the official [RESTful API](http://www.dev
 
 The lights and their position should be configured using the [HyperCon](https://github.com/tvdzwan/hyperion/wiki/Configuration) tool.
 
+# User account creation
+
+New apps have to be authenticated before control is granted. For this, create a new user account "newdeveloper" on your bridge as described here:
+
+http://www.developers.meethue.com/documentation/getting-started
+
 # Device configuration
 
 To enable the support, set "type" to "philipshue" and as output the IP adress of your [bridge](https://www.meethue.com/api/nupnp) in the device section of your Hyperion config file:
