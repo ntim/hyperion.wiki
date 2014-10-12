@@ -30,7 +30,7 @@ To enable the support, set "type" to "philipshue" and as output the IP adress of
 Not all [colors](http://www.developers.meethue.com/documentation/core-concepts) can be displayed by the Philips Hue devices and black will result in a bluish, dark color. Therefore, you can let Hyperion switch off your lights when the light should be black:
 
 ```json
-"switchOffOnBlack" : true
+                  "switchOffOnBlack" : true
 ```
 
 It should be noted, that switching on / off takes more time than a color change due to a fading animation of the device.
@@ -41,12 +41,13 @@ The performance of the Philips Hue system is limited. The bridge can handle up t
 Due to this limitation, the framegrabber frequency should be set to _10 / number-of-lights Hz_. This is an example for two lights
 
 ```json
- "framegrabber" :
-        {
-                "width" : 64,
-                "height" : 64,
-                "frequency_Hz" : 5.0
-        },
+"framegrabber" :
+         {
+                  "width" : 64,
+                  "height" : 64,
+                  "frequency_Hz" : 5.0
+         },
+         ...
 ```
 
 ## Smoothing
@@ -55,10 +56,10 @@ Should be turned off since it results in too frequent requests to the bridge.
 
 ```json
 "smoothing" :
-                {
-                        "type"            : "none",
-                        ...
-                }
+         {
+                  "type"            : "none",
+                  ...
+         }
 ```
 
 # Example configuration file
