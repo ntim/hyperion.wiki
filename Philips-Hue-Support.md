@@ -6,9 +6,11 @@ The lights and their position should be configured using the [HyperCon](https://
 
 # User account creation
 
-New apps have to be authenticated before control is granted. For this, create a new user account "newdeveloper" on your bridge as described here:
+New apps have to be authenticated before control is granted. For this, create a new user account on your bridge as described here:
 
 http://www.developers.meethue.com/documentation/getting-started
+
+The returned username will be put into the device configuration.
 
 # Device configuration
 
@@ -20,6 +22,7 @@ To enable the support, set "type" to "philipshue" and as output the IP adress of
                  "name"       : "MyPi",
                  "type"       : "philipshue",
                  "output"     : "192.168.178.33",
+                 "username"   : "your-username-goes-here",
                  "colorOrder" : "rgb",
                  "switchOffOnBlack" : false
          }
