@@ -24,9 +24,13 @@ To enable the support, set "type" to "philipshue" and as output the IP adress of
                  "output"     : "192.168.178.33",
                  "username"   : "your-username-goes-here",
                  "colorOrder" : "rgb",
-                 "switchOffOnBlack" : false
+                 "switchOffOnBlack" : false,
+                 "lightIds"   : [...]
          }
 ```
+
+The default behaviour is to read all available light ids from the bridge.
+By supplying an array of integers, this default can be overridden in the case that the order of lights on the bridge does not match the ordering of the lights in the configuration file.
 
 ## Switch lights off on black color
 
