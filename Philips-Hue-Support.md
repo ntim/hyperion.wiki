@@ -32,6 +32,9 @@ To enable the support, set "type" to "philipshue" and as output the IP adress of
 The default behaviour is to read all available light ids from the bridge.
 By supplying an array of integers, this default can be overridden in the case that the order of lights on the bridge does not match the ordering of the lights in the configuration file.
 
+The light ids can be obtained from your bridge under the following url:
+`http://ip-of-your-bridge/api/username/lights/`
+
 ## Switch lights off on black color
 
 Not all [colors](http://www.developers.meethue.com/documentation/core-concepts) can be displayed by the Philips Hue devices and black will result in a bluish, dark color. Therefore, you can let Hyperion switch off your lights when the light should be black:
